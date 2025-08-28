@@ -31,15 +31,15 @@ For that see the official [xremap installation guide](https://github.com/xremap/
 Recommended location:
 
 ```
-~/.config/xremap/windows-third-layer-copat-map.yml
+~/.config/xremap/windows-third-layer-compat-map.yml
 ```
 
 Download via `curl`:
 
 ```bash
 mkdir -p ~/.config/xremap
-curl -o ~/.config/xremap/windows-third-layer-copat-map.yml \
-    https://codeberg.org/marvin1099/xremap-german-keyboard/raw/branch/main/windows-third-layer-copat-map.yml
+curl -o ~/.config/xremap/windows-third-layer-compat-map.yml \
+    https://codeberg.org/marvin1099/xremap-german-keyboard/raw/branch/main/windows-third-layer-compat-map.yml
 ```
 
 [Or click here, download it manually](https://codeberg.org/marvin1099/xremap-german-keyboard/src/branch/main/windows-third-layer-copat-map.yml) and place the file in `~/.config/xremap/`.
@@ -59,7 +59,7 @@ Since `xremap` needs low-level input access, follow this guide to run it without
 
 Run the following:
 ```bash
-xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 ```
 
 If the mappings work correctly, continue to autostart setup.
@@ -79,7 +79,7 @@ mkdir -p ~/.config/autostart
 cat > ~/.config/autostart/xremap.desktop << 'EOF'
 [Desktop Entry]
 Type=Application
-Exec=xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+Exec=xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 Hidden=false
 NoDisplay=false
 X-GNOME-Autostart-enabled=true
@@ -101,7 +101,7 @@ with the following content:
 ```ini
 [Desktop Entry]
 Type=Application
-Exec=xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+Exec=xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 Hidden=false
 NoDisplay=false
 X-GNOME-Autostart-enabled=true
@@ -183,18 +183,18 @@ Weitere Informationen: [xremap Installationsanleitung](https://github.com/xremap
 Empfohlener Speicherort:
 
 ```
-~/.config/xremap/windows-third-layer-copat-map.yml
+~/.config/xremap/windows-third-layer-compat-map.yml
 ```
 
 Mit `curl` herunterladen:
 
 ```bash
 mkdir -p ~/.config/xremap
-curl -o ~/.config/xremap/windows-third-layer-copat-map.yml \
-    https://codeberg.org/marvin1099/xremap-german-keyboard/raw/branch/main/windows-third-layer-copat-map.yml
+curl -o ~/.config/xremap/windows-third-layer-compat-map.yml \
+    https://codeberg.org/marvin1099/xremap-german-keyboard/raw/branch/main/windows-third-layer-compat-map.yml
 ```
 
-[Oder klick hier, lade es manuell herunter](https://codeberg.org/marvin1099/xremap-german-keyboard/src/branch/main/windows-third-layer-copat-map.yml) und lege es in `~/.config/xremap/` ab.
+[Oder klick hier, lade es manuell herunter](https://codeberg.org/marvin1099/xremap-german-keyboard/src/branch/main/windows-third-layer-compat-map.yml) und lege es in `~/.config/xremap/` ab.
 
 ---
 
@@ -212,7 +212,7 @@ Da `xremap` Zugriff auf Eingabegeräte benötigt, erklärt diese Anleitung erkl�
 
 Führe folgenden Befehl aus:
 ```bash
-xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 ```
 
 Wenn die Belegung korrekt funktioniert, fortfahren mit Autostart.
@@ -231,7 +231,7 @@ mkdir -p ~/.config/autostart
 cat > ~/.config/autostart/xremap.desktop << 'EOF'
 [Desktop Entry]
 Type=Application
-Exec=xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+Exec=xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 Hidden=false
 NoDisplay=false
 X-GNOME-Autostart-enabled=true
@@ -253,7 +253,7 @@ mit folgendem Inhalt:
 ```ini
 [Desktop Entry]
 Type=Application
-Exec=xremap ~/.config/xremap/windows-third-layer-copat-map.yml
+Exec=xremap ~/.config/xremap/windows-third-layer-compat-map.yml
 Hidden=false
 NoDisplay=false
 X-GNOME-Autostart-enabled=true
