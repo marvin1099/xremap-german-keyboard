@@ -57,6 +57,7 @@ Since `xremap` needs low-level input access, follow this guide to run it without
 
 ### Run for first tests
 
+Run the following:
 ```bash
 xremap ~/.config/xremap/windows-third-layer-copat-map.yml
 ```
@@ -199,7 +200,7 @@ curl -o ~/.config/xremap/windows-third-layer-copat-map.yml \
 
 ## Erste Schritte
 
-Da `xremap` Zugriff auf Eingabegeräte benötigt, befolgen Sie diese Anleitung, um es **ohne sudo** auszuführen:
+Da `xremap` Zugriff auf Eingabegeräte benötigt, erklärt diese Anleitung erklärt wie es **ohne sudo** geht:
 
 * [xremap ohne sudo ausführen](https://github.com/xremap/xremap?tab=readme-ov-file#running-xremap-without-sudo)
 
@@ -209,6 +210,7 @@ Da `xremap` Zugriff auf Eingabegeräte benötigt, befolgen Sie diese Anleitung, 
 
 ### Für erste Tests
 
+Führe folgenden Befehl aus:
 ```bash
 xremap ~/.config/xremap/windows-third-layer-copat-map.yml
 ```
@@ -223,6 +225,7 @@ Verwenden Sie eine `.desktop` Datei in `~/.config/autostart/`.
 
 #### Automatisch generieren
 
+Führe folgende Befehle aus:
 ```bash
 mkdir -p ~/.config/autostart
 cat > ~/.config/autostart/xremap.desktop << 'EOF'
