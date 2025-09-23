@@ -145,11 +145,6 @@ On German keyboard layouts, the **physical keys** are displayed differently:
 
 ---
 
-If you want, I can **also add this directly as a small “Key Naming Notes / Hinweise zu Tastennamen” section** at the bottom of your README, so it’s right next to the mapping table and clearly visible. Do you want me to do that?
-
-
----
-
 # Deutsch
 
 Dies ist eine einfache **xremap**-Konfigurationsdatei für Linux, die  
